@@ -45,13 +45,15 @@ Two-elevator controller for a 6-stop building (B, G, F1–F4) in SystemVerilog, 
 The controller reads the buttons and sensors, registers the hall calls, assigns each call to one car, and drives the motors and doors through the two elevator FSMs.
 
 <p align="center">
-  <img src="docs/images/architecture_block_diagram.png" alt="Architecture block diagram" width="650">
+  <img width="1386" height="890" alt="architecture_block_diagram" src="https://github.com/user-attachments/assets/79109078-47e3-4ba9-90b4-6b61bbc9d1e3" />
+
 </p>
 
 The detailed block diagram shows every signal between the controller and the two elevator FSMs:
 
 <p align="center">
-  <img src="docs/images/system_block_diagram.png" alt="Detailed system block diagram" width="850">
+  <img width="1829" height="1297" alt="system_block_diagram" src="https://github.com/user-attachments/assets/6e5a3381-e0fc-4cd8-83bf-e8f106521b36" />
+
 </p>
 
 ---
@@ -93,7 +95,8 @@ The detailed block diagram shows every signal between the controller and the two
 ## Verification Environment
 
 <p align="center">
-  <img src="docs/images/uvm_hierarchy.png" alt="UVM testbench hierarchy" width="750">
+  <img width="1947" height="1819" alt="uvm_hierarchy" src="https://github.com/user-attachments/assets/a9d05567-d8a1-47e9-af49-db498630cccc" />
+
 </p>
 
 | Component | Role |
@@ -129,13 +132,15 @@ The detailed block diagram shows every signal between the controller and the two
 **T6.1:** two hall calls are dispatched to different cars. Each car goes to its own call, stops and opens its door, and the call is then served and cleared.
 
 <p align="center">
-  <img src="docs/images/T6.1.png" alt="Waveform T6.1" width="900">
+  <img width="1882" height="407" alt="T6 1" src="https://github.com/user-attachments/assets/6a9a2366-1c69-473c-9832-a09d21fe708a" />
+
 </p>
 
 **T6.3:** both cars are busy and moving away from a new call. The dispatcher still assigns the call, and the owning car answers it after finishing its current work.
 
 <p align="center">
-  <img src="docs/images/T6.3.png" alt="Waveform T6.3" width="900">
+  <img width="1791" height="442" alt="T6 3" src="https://github.com/user-attachments/assets/d02c0656-5cfc-4c49-9877-afb3ee92b7af" />
+
 </p>
 
 ---
