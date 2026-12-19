@@ -1,0 +1,1432 @@
+Coverage Report by instance with details
+
+=================================================================================
+=== Instance: /tb_top/elv_vif
+=== Design Unit: work.elv_if
+=================================================================================
+
+Assertion Coverage:
+    Assertions                      11        11         0   100.00%
+--------------------------------------------------------------------
+Name                 File(Line)                   Failure      Pass 
+                                                  Count        Count
+--------------------------------------------------------------------
+/tb_top/elv_vif/a_door_0
+                     uvm_env/elv_if.sv(50)              0          8
+/tb_top/elv_vif/a_door_1
+                     uvm_env/elv_if.sv(52)              0          8
+/tb_top/elv_vif/a_dir_0
+                     uvm_env/elv_if.sv(56)              0          9
+/tb_top/elv_vif/a_dir_1
+                     uvm_env/elv_if.sv(58)              0          9
+/tb_top/elv_vif/a_stop_0
+                     uvm_env/elv_if.sv(62)              0          8
+/tb_top/elv_vif/a_stop_1
+                     uvm_env/elv_if.sv(64)              0          8
+/tb_top/elv_vif/a_loc_0
+                     uvm_env/elv_if.sv(71)              0          8
+/tb_top/elv_vif/a_loc_1
+                     uvm_env/elv_if.sv(76)              0          8
+/tb_top/elv_vif/a_hold_0
+                     uvm_env/elv_if.sv(80)              0          8
+/tb_top/elv_vif/a_hold_1
+                     uvm_env/elv_if.sv(82)              0          8
+/tb_top/elv_vif/a_reset
+                     uvm_env/elv_if.sv(86)              0          9
+
+=================================================================================
+=== Instance: /tb_top/dut/elevator_0
+=== Design Unit: work.elevator_fsm
+=================================================================================
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                        69        69         0   100.00%
+
+================================Branch Details================================
+
+Branch Coverage for instance /tb_top/dut/elevator_0
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File rtl/elv_fsm.sv
+------------------------------------IF Branch------------------------------------
+    91                                       167     Count coming in to IF
+    91              1                         96     
+    91              2                         71     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    92                                       167     Count coming in to IF
+    92              1                         96     
+    92              2                         71     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    93                                       136     Count coming in to IF
+    93              1                         74     
+    93              2                         62     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    94                                       136     Count coming in to IF
+    94              1                         74     
+    94              2                         62     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    95                                       202     Count coming in to IF
+    95              1                        107     
+    95              2                         95     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    96                                       202     Count coming in to IF
+    96              1                        107     
+    96              2                         95     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    104                                      359     Count coming in to IF
+    104             1                        200     
+    104             2                        159     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    105                                      361     Count coming in to IF
+    105             1                        191     
+    105             2                        170     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    114                                      473     Count coming in to IF
+    114             1                         24     
+    116             1                        449     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    124                                      401     Count coming in to IF
+    124             1                         24     
+    126             1                        377     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    137                                     1564     Count coming in to IF
+    137             1                         24     
+    141             1                       1540     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    145                                     1540     Count coming in to IF
+    145             1                       1007     
+    148             1                        533     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    146                                     1007     Count coming in to IF
+    146             1                       1006     
+                                               1     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------CASE Branch------------------------------------
+    161                                     1124     Count coming in to CASE
+    164             1                        172     
+    185             1                        195     
+    199             1                        183     
+    217             1                        462     
+    231             1                         94     
+    256             1                         18     
+Branch totals: 6 hits of 6 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    165                                      172     Count coming in to IF
+    165             1                          9     
+    171             1                        146     
+                                              17     All False Count
+Branch totals: 3 hits of 3 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    167                                        9     Count coming in to IF
+    167             1                          3     
+    169             1                          1     
+                                               5     All False Count
+Branch totals: 3 hits of 3 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    172                                      146     Count coming in to IF
+    172             1                         26     
+    175             1                         25     
+                                              95     All False Count
+Branch totals: 3 hits of 3 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    186                                      195     Count coming in to IF
+    186             1                         93     
+                                             102     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    187                                       93     Count coming in to IF
+    187             1                         45     
+    189             1                          7     
+                                              41     All False Count
+Branch totals: 3 hits of 3 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    200                                      183     Count coming in to IF
+    200             1                         84     
+                                              99     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    201                                       84     Count coming in to IF
+    201             1                         44     
+    203             1                          3     
+                                              37     All False Count
+Branch totals: 3 hits of 3 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    218                                      462     Count coming in to IF
+    218             1                        111     
+                                             351     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    219                                      111     Count coming in to IF
+    219             1                         35     
+    222             1                         76     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    220                                       35     Count coming in to IF
+    220             1                         19     
+    221             1                         16     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    232                                       94     Count coming in to IF
+    232             1                          3     
+    234             1                          1     
+    236             1                          9     
+    239             1                         10     
+    242             1                          6     
+    245             1                          1     
+    248             1                          6     
+    251             1                         58     
+Branch totals: 8 hits of 8 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    237                                        9     Count coming in to IF
+    237             1                          3     
+    238             1                          6     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    243                                        6     Count coming in to IF
+    243             1                          5     
+    244             1                          1     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+
+Condition Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Conditions                      27        24         3    88.88%
+
+================================Condition Details================================
+
+Condition Coverage for instance /tb_top/dut/elevator_0 --
+
+  File rtl/elv_fsm.sv
+----------------Focused Condition View-------------------
+Line       145 Item    1  ((current_state == STOP) && (next_state == STOP))
+Condition totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       165 Item    1  ((car_here || up_here) || dn_here)
+Condition totals: 3 of 3 input terms covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       172 Item    1  (car_above || (~car_below && hall_above))
+Condition totals: 3 of 3 input terms covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       175 Item    1  (car_below || hall_below)
+Condition totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       187 Item    1  (car_here || up_here)
+Condition totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       189 Item    1  ((car_above ~| hall_above) && dn_here)
+Condition totals: 2 of 3 input terms covered = 66.66%
+
+  Input Term   Covered  Reason for no coverage   Hint
+ -----------  --------  -----------------------  --------------
+   car_above         Y
+  hall_above         Y
+     dn_here         N  '_0' not hit             Hit '_0'
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:          5  car_above_0           (dn_here && ~hall_above)      
+  Row   2:          6  car_above_1           ~hall_above                   
+  Row   3:          5  hall_above_0          (dn_here && ~car_above)       
+  Row   4:          5  hall_above_1          ~car_above                    
+  Row   5:    ***0***  dn_here_0             (car_above ~| hall_above)     
+  Row   6:          5  dn_here_1             (car_above ~| hall_above)     
+
+----------------Focused Condition View-------------------
+Line       201 Item    1  (car_here || dn_here)
+Condition totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       203 Item    1  ((car_below ~| hall_below) && up_here)
+Condition totals: 2 of 3 input terms covered = 66.66%
+
+  Input Term   Covered  Reason for no coverage   Hint
+ -----------  --------  -----------------------  --------------
+   car_below         Y
+  hall_below         Y
+     up_here         N  '_0' not hit             Hit '_0'
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:          3  car_below_0           (up_here && ~hall_below)      
+  Row   2:          7  car_below_1           ~hall_below                   
+  Row   3:          3  hall_below_0          (up_here && ~car_below)       
+  Row   4:          4  hall_below_1          ~car_below                    
+  Row   5:    ***0***  up_here_0             (car_below ~| hall_below)     
+  Row   6:          3  up_here_1             (car_below ~| hall_below)     
+
+----------------Focused Condition View-------------------
+Line       218 Item    1  (dwell_done && ~i_door_open)
+Condition totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       219 Item    1  (car_ahead || (~car_behind && hall_ahead))
+Condition totals: 3 of 3 input terms covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       232 Item    1  (car_here || same_here)
+Condition totals: 1 of 2 input terms covered = 50.00%
+
+  Input Term   Covered  Reason for no coverage   Hint
+ -----------  --------  -----------------------  --------------
+    car_here         N  '_1' not hit             Hit '_1'
+   same_here         Y
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:          8  car_here_0            ~same_here                    
+  Row   2:    ***0***  car_here_1            -                             
+  Row   3:          8  same_here_0           ~car_here                     
+  Row   4:          2  same_here_1           ~car_here                     
+
+
+Expression Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Expressions                     21        21         0   100.00%
+
+================================Expression Details================================
+
+Expression Coverage for instance /tb_top/dut/elevator_0 --
+
+  File rtl/elv_fsm.sv
+----------------Focused Expression View-----------------
+Line       81 Item    1  (i_location != last_loc)
+Expression totals: 1 of 1 input term covered = 100.00%
+
+-----------Focused Expression View (Bimodal)------------
+Line       91 Item    1  (dir? car_above: car_below)
+Expression totals: 3 of 3 input terms covered = 100.00%
+
+-----------Focused Expression View (Bimodal)------------
+Line       92 Item    1  (dir? car_below: car_above)
+Expression totals: 3 of 3 input terms covered = 100.00%
+
+-----------Focused Expression View (Bimodal)------------
+Line       93 Item    1  (dir? hall_above: hall_below)
+Expression totals: 3 of 3 input terms covered = 100.00%
+
+-----------Focused Expression View (Bimodal)------------
+Line       94 Item    1  (dir? hall_below: hall_above)
+Expression totals: 3 of 3 input terms covered = 100.00%
+
+-----------Focused Expression View (Bimodal)------------
+Line       95 Item    1  (dir? up_here: dn_here)
+Expression totals: 3 of 3 input terms covered = 100.00%
+
+-----------Focused Expression View (Bimodal)------------
+Line       96 Item    1  (dir? dn_here: up_here)
+Expression totals: 3 of 3 input terms covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       107 Item    1  (current_state == IDLE)
+Expression totals: 1 of 1 input term covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       132 Item    1  (door_counter == (10 - 1))
+Expression totals: 1 of 1 input term covered = 100.00%
+
+
+FSM Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    FSM States                       5         5         0   100.00%
+    FSM Transitions                 15        15         0   100.00%
+
+================================FSM Details================================
+
+FSM Coverage for instance /tb_top/dut/elevator_0 --
+
+FSM_ID: current_state
+    Current State Object : current_state
+    ----------------------
+    State Value MapInfo :
+    ---------------------
+Line          State Name               Value
+----          ----------               -----
+ 164                IDLE                   0
+ 199                DOWN                   2
+ 185                  UP                   1
+ 217                STOP                   4
+ 231               CHECK                   8
+    Covered States :
+    ----------------
+                   State           Hit_count
+                   -----           ---------
+                    IDLE                 150          
+                    DOWN                  96          
+                      UP                 106          
+                    STOP                1119          
+                   CHECK                  93          
+    Covered Transitions :
+    ---------------------
+Line            Trans_ID           Hit_count          Transition          
+----            --------           ---------          ----------          
+ 176                   0                  25          IDLE -> DOWN                  
+ 173                   1                  26          IDLE -> UP                    
+ 166                   2                   9          IDLE -> STOP                  
+ 205                   3                  47          DOWN -> STOP                  
+ 138                   4                   1          DOWN -> IDLE                  
+ 191                   5                  52          UP -> STOP                    
+ 138                   6                   1          UP -> IDLE                    
+ 223                   7                  76          STOP -> CHECK                 
+ 221                   8                  16          STOP -> DOWN                  
+ 220                   9                  19          STOP -> UP                    
+ 138                  10                   1          STOP -> IDLE                  
+ 252                  11                  57          CHECK -> IDLE                 
+ 247                  12                   4          CHECK -> STOP                 
+ 244                  13                   7          CHECK -> DOWN                 
+ 243                  14                   8          CHECK -> UP                   
+
+
+    Summary                       Bins      Hits    Misses  Coverage
+    -------                       ----      ----    ------  --------
+        FSM States                   5         5         0   100.00%
+        FSM Transitions             15        15         0   100.00%
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      73        73         0   100.00%
+
+================================Statement Details================================
+
+Statement Coverage for instance /tb_top/dut/elevator_0 --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File rtl/elv_fsm.sv
+    75              1                        195     
+    76              1                        195     
+    77              1                        195     
+    81              1                        394     
+    82              1                        337     
+    83              1                        337     
+    84              1                        337     
+    85              1                        314     
+    86              1                        314     
+    87              1                        258     
+    88              1                        260     
+    91              1                        176     
+    92              1                        176     
+    93              1                        145     
+    94              1                        145     
+    95              1                        211     
+    96              1                        211     
+    101             1                        553     
+    104             1                        377     
+    105             1                        379     
+    107             1                        367     
+    113             1                        473     
+    115             1                         24     
+    117             1                        449     
+    123             1                        401     
+    125             1                         24     
+    127             1                        377     
+    132             1                       1136     
+    136             1                       1564     
+    138             1                         24     
+    139             1                         24     
+    140             1                         24     
+    142             1                       1540     
+    143             1                       1540     
+    147             1                       1006     
+    149             1                        533     
+    156             1                       1124     
+    158             1                       1124     
+    159             1                       1124     
+    166             1                          9     
+    168             1                          3     
+    170             1                          1     
+    173             1                         26     
+    174             1                         26     
+    176             1                         25     
+    177             1                         25     
+    188             1                         45     
+    190             1                          7     
+    191             1                          7     
+    202             1                         44     
+    204             1                          3     
+    205             1                          3     
+    220             1                         19     
+    221             1                         16     
+    223             1                         76     
+    233             1                          3     
+    235             1                          1     
+    237             1                          3     
+    238             1                          6     
+    240             1                         10     
+    241             1                         10     
+    243             1                          5     
+    244             1                          1     
+    246             1                          1     
+    247             1                          1     
+    249             1                          6     
+    250             1                          6     
+    252             1                         58     
+    257             1                         18     
+    265             1                        310     
+    266             1                        310     
+    267             1                        310     
+    268             1                        310     
+Toggle Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Toggles                        200       188        12    94.00%
+
+================================Toggle Details================================
+
+Toggle Coverage for instance /tb_top/dut/elevator_0 --
+
+                                              Node      1H->0L      0L->1H                          "Coverage"
+                                              ---------------------------------------------------------------
+                                     above_mask[0]           0           0                                0.00 
+                                     below_mask[5]           0           0                                0.00 
+                                     current_state               ENUM type       Value       Count 
+                                      i_hall_dn[0]           0           0                                0.00 
+                                      i_hall_up[5]           0           0                                0.00 
+                                        next_state               ENUM type       Value       Count 
+                                    o_served_dn[0]           0           0                                0.00 
+                                    o_served_up[5]           0           0                                0.00 
+
+Total Node Count     =        105 
+Toggled Node Count   =         99 
+Untoggled Node Count =          6 
+
+Toggle Coverage      =      94.00% (188 of 200 bins)
+
+=================================================================================
+=== Instance: /tb_top/dut/elevator_1
+=== Design Unit: work.elevator_fsm
+=================================================================================
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                        69        69         0   100.00%
+
+================================Branch Details================================
+
+Branch Coverage for instance /tb_top/dut/elevator_1
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File rtl/elv_fsm.sv
+------------------------------------IF Branch------------------------------------
+    91                                       155     Count coming in to IF
+    91              1                         84     
+    91              2                         71     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    92                                       155     Count coming in to IF
+    92              1                         84     
+    92              2                         71     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    93                                       135     Count coming in to IF
+    93              1                         75     
+    93              2                         60     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    94                                       135     Count coming in to IF
+    94              1                         75     
+    94              2                         60     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    95                                       200     Count coming in to IF
+    95              1                        111     
+    95              2                         89     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    96                                       200     Count coming in to IF
+    96              1                        111     
+    96              2                         89     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    104                                      352     Count coming in to IF
+    104             1                        214     
+    104             2                        138     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    105                                      340     Count coming in to IF
+    105             1                        166     
+    105             2                        174     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    114                                      412     Count coming in to IF
+    114             1                         24     
+    116             1                        388     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    124                                      350     Count coming in to IF
+    124             1                         24     
+    126             1                        326     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    137                                     1413     Count coming in to IF
+    137             1                         24     
+    141             1                       1389     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    145                                     1389     Count coming in to IF
+    145             1                        915     
+    148             1                        474     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    146                                      915     Count coming in to IF
+    146             1                        914     
+                                               1     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------CASE Branch------------------------------------
+    161                                     1023     Count coming in to CASE
+    164             1                        182     
+    185             1                        177     
+    199             1                        146     
+    217             1                        413     
+    231             1                         87     
+    256             1                         18     
+Branch totals: 6 hits of 6 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    165                                      182     Count coming in to IF
+    165             1                         21     
+    171             1                        143     
+                                              18     All False Count
+Branch totals: 3 hits of 3 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    167                                       21     Count coming in to IF
+    167             1                          9     
+    169             1                          6     
+                                               6     All False Count
+Branch totals: 3 hits of 3 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    172                                      143     Count coming in to IF
+    172             1                         18     
+    175             1                         25     
+                                             100     All False Count
+Branch totals: 3 hits of 3 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    186                                      177     Count coming in to IF
+    186             1                         86     
+                                              91     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    187                                       86     Count coming in to IF
+    187             1                         31     
+    189             1                          7     
+                                              48     All False Count
+Branch totals: 3 hits of 3 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    200                                      146     Count coming in to IF
+    200             1                         65     
+                                              81     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    201                                       65     Count coming in to IF
+    201             1                         30     
+    203             1                          6     
+                                              29     All False Count
+Branch totals: 3 hits of 3 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    218                                      413     Count coming in to IF
+    218             1                        101     
+                                             312     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    219                                      101     Count coming in to IF
+    219             1                         26     
+    222             1                         75     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    220                                       26     Count coming in to IF
+    220             1                         17     
+    221             1                          9     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    232                                       87     Count coming in to IF
+    232             1                          5     
+    234             1                          1     
+    236             1                          4     
+    239             1                          7     
+    242             1                          3     
+    245             1                          2     
+    248             1                          3     
+    251             1                         62     
+Branch totals: 8 hits of 8 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    237                                        4     Count coming in to IF
+    237             1                          2     
+    238             1                          2     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    243                                        3     Count coming in to IF
+    243             1                          2     
+    244             1                          1     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+
+Condition Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Conditions                      27        24         3    88.88%
+
+================================Condition Details================================
+
+Condition Coverage for instance /tb_top/dut/elevator_1 --
+
+  File rtl/elv_fsm.sv
+----------------Focused Condition View-------------------
+Line       145 Item    1  ((current_state == STOP) && (next_state == STOP))
+Condition totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       165 Item    1  ((car_here || up_here) || dn_here)
+Condition totals: 3 of 3 input terms covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       172 Item    1  (car_above || (~car_below && hall_above))
+Condition totals: 3 of 3 input terms covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       175 Item    1  (car_below || hall_below)
+Condition totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       187 Item    1  (car_here || up_here)
+Condition totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       189 Item    1  ((car_above ~| hall_above) && dn_here)
+Condition totals: 2 of 3 input terms covered = 66.66%
+
+  Input Term   Covered  Reason for no coverage   Hint
+ -----------  --------  -----------------------  --------------
+   car_above         Y
+  hall_above         Y
+     dn_here         N  '_0' not hit             Hit '_0'
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:          3  car_above_0           (dn_here && ~hall_above)      
+  Row   2:          7  car_above_1           ~hall_above                   
+  Row   3:          3  hall_above_0          (dn_here && ~car_above)       
+  Row   4:          2  hall_above_1          ~car_above                    
+  Row   5:    ***0***  dn_here_0             (car_above ~| hall_above)     
+  Row   6:          3  dn_here_1             (car_above ~| hall_above)     
+
+----------------Focused Condition View-------------------
+Line       201 Item    1  (car_here || dn_here)
+Condition totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       203 Item    1  ((car_below ~| hall_below) && up_here)
+Condition totals: 2 of 3 input terms covered = 66.66%
+
+  Input Term   Covered  Reason for no coverage   Hint
+ -----------  --------  -----------------------  --------------
+   car_below         Y
+  hall_below         Y
+     up_here         N  '_0' not hit             Hit '_0'
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:          4  car_below_0           (up_here && ~hall_below)      
+  Row   2:          4  car_below_1           ~hall_below                   
+  Row   3:          4  hall_below_0          (up_here && ~car_below)       
+  Row   4:          4  hall_below_1          ~car_below                    
+  Row   5:    ***0***  up_here_0             (car_below ~| hall_below)     
+  Row   6:          4  up_here_1             (car_below ~| hall_below)     
+
+----------------Focused Condition View-------------------
+Line       218 Item    1  (dwell_done && ~i_door_open)
+Condition totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       219 Item    1  (car_ahead || (~car_behind && hall_ahead))
+Condition totals: 3 of 3 input terms covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       232 Item    1  (car_here || same_here)
+Condition totals: 1 of 2 input terms covered = 50.00%
+
+  Input Term   Covered  Reason for no coverage   Hint
+ -----------  --------  -----------------------  --------------
+    car_here         N  '_1' not hit             Hit '_1'
+   same_here         Y
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:          8  car_here_0            ~same_here                    
+  Row   2:    ***0***  car_here_1            -                             
+  Row   3:          8  same_here_0           ~car_here                     
+  Row   4:          3  same_here_1           ~car_here                     
+
+
+Expression Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Expressions                     21        21         0   100.00%
+
+================================Expression Details================================
+
+Expression Coverage for instance /tb_top/dut/elevator_1 --
+
+  File rtl/elv_fsm.sv
+----------------Focused Expression View-----------------
+Line       81 Item    1  (i_location != last_loc)
+Expression totals: 1 of 1 input term covered = 100.00%
+
+-----------Focused Expression View (Bimodal)------------
+Line       91 Item    1  (dir? car_above: car_below)
+Expression totals: 3 of 3 input terms covered = 100.00%
+
+-----------Focused Expression View (Bimodal)------------
+Line       92 Item    1  (dir? car_below: car_above)
+Expression totals: 3 of 3 input terms covered = 100.00%
+
+-----------Focused Expression View (Bimodal)------------
+Line       93 Item    1  (dir? hall_above: hall_below)
+Expression totals: 3 of 3 input terms covered = 100.00%
+
+-----------Focused Expression View (Bimodal)------------
+Line       94 Item    1  (dir? hall_below: hall_above)
+Expression totals: 3 of 3 input terms covered = 100.00%
+
+-----------Focused Expression View (Bimodal)------------
+Line       95 Item    1  (dir? up_here: dn_here)
+Expression totals: 3 of 3 input terms covered = 100.00%
+
+-----------Focused Expression View (Bimodal)------------
+Line       96 Item    1  (dir? dn_here: up_here)
+Expression totals: 3 of 3 input terms covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       107 Item    1  (current_state == IDLE)
+Expression totals: 1 of 1 input term covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       132 Item    1  (door_counter == (10 - 1))
+Expression totals: 1 of 1 input term covered = 100.00%
+
+
+FSM Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    FSM States                       5         5         0   100.00%
+    FSM Transitions                 15        15         0   100.00%
+
+================================FSM Details================================
+
+FSM Coverage for instance /tb_top/dut/elevator_1 --
+
+FSM_ID: current_state
+    Current State Object : current_state
+    ----------------------
+    State Value MapInfo :
+    ---------------------
+Line          State Name               Value
+----          ----------               -----
+ 164                IDLE                   0
+ 199                DOWN                   2
+ 185                  UP                   1
+ 217                STOP                   4
+ 231               CHECK                   8
+    Covered States :
+    ----------------
+                   State           Hit_count
+                   -----           ---------
+                    IDLE                 158          
+                    DOWN                  74          
+                      UP                  78          
+                    STOP                1017          
+                   CHECK                  86          
+    Covered Transitions :
+    ---------------------
+Line            Trans_ID           Hit_count          Transition          
+----            --------           ---------          ----------          
+ 176                   0                  25          IDLE -> DOWN                  
+ 173                   1                  18          IDLE -> UP                    
+ 166                   2                  21          IDLE -> STOP                  
+ 205                   3                  36          DOWN -> STOP                  
+ 138                   4                   1          DOWN -> IDLE                  
+ 191                   5                  38          UP -> STOP                    
+ 138                   6                   1          UP -> IDLE                    
+ 223                   7                  75          STOP -> CHECK                 
+ 221                   8                   9          STOP -> DOWN                  
+ 220                   9                  17          STOP -> UP                    
+ 138                  10                   1          STOP -> IDLE                  
+ 252                  11                  61          CHECK -> IDLE                 
+ 247                  12                   7          CHECK -> STOP                 
+ 244                  13                   3          CHECK -> DOWN                 
+ 243                  14                   4          CHECK -> UP                   
+
+
+    Summary                       Bins      Hits    Misses  Coverage
+    -------                       ----      ----    ------  --------
+        FSM States                   5         5         0   100.00%
+        FSM Transitions             15        15         0   100.00%
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      73        73         0   100.00%
+
+================================Statement Details================================
+
+Statement Coverage for instance /tb_top/dut/elevator_1 --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File rtl/elv_fsm.sv
+    75              1                        169     
+    76              1                        169     
+    77              1                        169     
+    81              1                        344     
+    82              1                        284     
+    83              1                        284     
+    84              1                        284     
+    85              1                        286     
+    86              1                        286     
+    87              1                        238     
+    88              1                        226     
+    91              1                        164     
+    92              1                        164     
+    93              1                        144     
+    94              1                        144     
+    95              1                        209     
+    96              1                        209     
+    101             1                        495     
+    104             1                        370     
+    105             1                        358     
+    107             1                        335     
+    113             1                        412     
+    115             1                         24     
+    117             1                        388     
+    123             1                        350     
+    125             1                         24     
+    127             1                        326     
+    132             1                       1034     
+    136             1                       1413     
+    138             1                         24     
+    139             1                         24     
+    140             1                         24     
+    142             1                       1389     
+    143             1                       1389     
+    147             1                        914     
+    149             1                        474     
+    156             1                       1023     
+    158             1                       1023     
+    159             1                       1023     
+    166             1                         21     
+    168             1                          9     
+    170             1                          6     
+    173             1                         18     
+    174             1                         18     
+    176             1                         25     
+    177             1                         25     
+    188             1                         31     
+    190             1                          7     
+    191             1                          7     
+    202             1                         30     
+    204             1                          6     
+    205             1                          6     
+    220             1                         17     
+    221             1                          9     
+    223             1                         75     
+    233             1                          5     
+    235             1                          1     
+    237             1                          2     
+    238             1                          2     
+    240             1                          7     
+    241             1                          7     
+    243             1                          2     
+    244             1                          1     
+    246             1                          2     
+    247             1                          2     
+    249             1                          3     
+    250             1                          3     
+    252             1                         62     
+    257             1                         18     
+    265             1                        274     
+    266             1                        274     
+    267             1                        274     
+    268             1                        274     
+Toggle Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Toggles                        200       188        12    94.00%
+
+================================Toggle Details================================
+
+Toggle Coverage for instance /tb_top/dut/elevator_1 --
+
+                                              Node      1H->0L      0L->1H                          "Coverage"
+                                              ---------------------------------------------------------------
+                                     above_mask[0]           0           0                                0.00 
+                                     below_mask[5]           0           0                                0.00 
+                                     current_state               ENUM type       Value       Count 
+                                      i_hall_dn[0]           0           0                                0.00 
+                                      i_hall_up[5]           0           0                                0.00 
+                                        next_state               ENUM type       Value       Count 
+                                    o_served_dn[0]           0           0                                0.00 
+                                    o_served_up[5]           0           0                                0.00 
+
+Total Node Count     =        105 
+Toggled Node Count   =         99 
+Untoggled Node Count =          6 
+
+Toggle Coverage      =      94.00% (188 of 200 bins)
+
+=================================================================================
+=== Instance: /tb_top/dut
+=== Design Unit: work.elevator_controller
+=================================================================================
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                        13        13         0   100.00%
+
+================================Branch Details================================
+
+Branch Coverage for instance /tb_top/dut
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File rtl/elv_controller.sv
+------------------------------------IF Branch------------------------------------
+    84                                       218     Count coming in to IF
+    84              1                         81     
+    84              2                        137     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    85                                       218     Count coming in to IF
+    85              1                        108     
+    87              1                         28     
+    91              1                         82     
+Branch totals: 3 hits of 3 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    99                                      1064     Count coming in to IF
+    99              1                         24     
+    104             1                       1040     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    107                                     6240     Count coming in to IF
+    107             1                         57     
+    109             1                         57     
+                                            6126     All False Count
+Branch totals: 3 hits of 3 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    114                                     6240     Count coming in to IF
+    114             1                         52     
+    116             1                         52     
+                                            6136     All False Count
+Branch totals: 3 hits of 3 branches = 100.00%
+
+
+Condition Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Conditions                      13        13         0   100.00%
+
+================================Condition Details================================
+
+Condition Coverage for instance /tb_top/dut --
+
+  File rtl/elv_controller.sv
+----------------Focused Condition View-------------------
+Line       84 Item    1  (car_loc > call_floor)
+Condition totals: 1 of 1 input term covered = 100.00%
+
+-----------Focused Condition View (Bimodal)--------------
+Line       87 Item    1  ((car_dir == call_dir) && ((car_dir && (call_floor >= car_loc)) || (~car_dir && (call_floor <= car_loc))))
+Condition totals: 4 of 4 input terms covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       107 Item    1  (served_up_0[f] | served_up_1[f])
+Condition totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       109 Item    1  (up_call_w[f] && ~hall_up_r[f])
+Condition totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       114 Item    1  (served_dn_0[f] | served_dn_1[f])
+Condition totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       116 Item    1  (down_call_w[f] && ~hall_dn_r[f])
+Condition totals: 2 of 2 input terms covered = 100.00%
+
+
+Expression Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Expressions                      2         2         0   100.00%
+
+================================Expression Details================================
+
+Expression Coverage for instance /tb_top/dut --
+
+  File rtl/elv_controller.sv
+----------------Focused Expression View-----------------
+Line       111 Item    1  (call_cost(loc_1,idle_1,dir_1,pending_1,f,1) < call_cost(loc_0,idle_0,dir_0,pending_0,f,1))
+Expression totals: 1 of 1 input term covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       118 Item    1  (call_cost(loc_1,idle_1,dir_1,pending_1,f,0) < call_cost(loc_0,idle_0,dir_0,pending_0,f,0))
+Expression totals: 1 of 1 input term covered = 100.00%
+
+
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      33        33         0   100.00%
+
+================================Statement Details================================
+
+Statement Coverage for instance /tb_top/dut --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File rtl/elv_controller.sv
+    43              1                        158     
+    44              1                        150     
+    45              1                        341     
+    46              1                        341     
+    47              1                        132     
+    48              1                        124     
+    49              1                        132     
+    50              1                        124     
+    51              1                        128     
+    52              1                        126     
+    55              1                        715     
+    56              1                        702     
+    65              1                        508     
+    66              1                        508     
+    66              2                       3048     
+    67              1                       3048     
+    84              1                        218     
+    86              1                        108     
+    90              1                         28     
+    92              1                         82     
+    98              1                       1064     
+    100             1                         24     
+    101             1                         24     
+    102             1                         24     
+    103             1                         24     
+    105             1                       1040     
+    105             2                       6240     
+    108             1                         57     
+    110             1                         57     
+    111             1                         57     
+    115             1                         52     
+    117             1                         52     
+    118             1                         52     
+Toggle Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Toggles                        280       188        92    67.14%
+
+================================Toggle Details================================
+
+Toggle Coverage for instance /tb_top/dut --
+
+                                              Node      1H->0L      0L->1H                          "Coverage"
+                                              ---------------------------------------------------------------
+                                       dn_owner[0]           0           0                                0.00 
+                                    down_call_w[0]           0           0                                0.00 
+                                           f[0-31]           0           0                                0.00 
+                                      hall_dn_0[0]           0           0                                0.00 
+                                      hall_dn_1[0]           0           0                                0.00 
+                                      hall_dn_r[0]           0           0                                0.00 
+                                      hall_up_0[5]           0           0                                0.00 
+                                      hall_up_1[5]           0           0                                0.00 
+                                      hall_up_r[5]           0           0                                0.00 
+                                    served_dn_0[0]           0           0                                0.00 
+                                    served_dn_1[0]           0           0                                0.00 
+                                    served_up_0[5]           0           0                                0.00 
+                                    served_up_1[5]           0           0                                0.00 
+                                      up_call_w[5]           0           0                                0.00 
+                                       up_owner[5]           0           0                                0.00 
+
+Total Node Count     =        140 
+Toggled Node Count   =         94 
+Untoggled Node Count =         46 
+
+Toggle Coverage      =      67.14% (188 of 280 bins)
+
+=================================================================================
+=== Instance: /elv_tb_pkg
+=== Design Unit: work.elv_tb_pkg
+=================================================================================
+
+Covergroup Coverage:
+    Covergroups                      1        na        na   100.00%
+        Coverpoints/Crosses          5        na        na        na
+            Covergroup Bins         46        46         0   100.00%
+----------------------------------------------------------------------------------------------------------
+Covergroup                                             Metric       Goal       Bins    Status               
+                                                                                                         
+----------------------------------------------------------------------------------------------------------
+ TYPE /elv_tb_pkg/elv_coverage/elv_cg                 100.00%        100          -    Covered              
+    covered/total bins:                                    46         46          -                      
+    missing/total bins:                                     0         46          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint cp_kind                                100.00%        100          -    Covered              
+        covered/total bins:                                 4          4          -                      
+        missing/total bins:                                 0          4          -                      
+        % Hit:                                        100.00%        100          -                      
+        ignore_bin other                                  315                     -    Occurred             
+        bin hall_up                                        70          1          -    Covered              
+        bin hall_down                                      66          1          -    Covered              
+        bin car_req                                       137          1          -    Covered              
+        bin car_stop                                      214          1          -    Covered              
+    Coverpoint cp_floor                               100.00%        100          -    Covered              
+        covered/total bins:                                 6          6          -                      
+        missing/total bins:                                 0          6          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin f[0]                                          231          1          -    Covered              
+        bin f[1]                                          132          1          -    Covered              
+        bin f[2]                                          114          1          -    Covered              
+        bin f[3]                                          109          1          -    Covered              
+        bin f[4]                                          115          1          -    Covered              
+        bin f[5]                                          101          1          -    Covered              
+    Coverpoint cp_car                                 100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin auto[0]                                       491          1          -    Covered              
+        bin auto[1]                                       311          1          -    Covered              
+    Cross kind_x_floor                                100.00%        100          -    Covered              
+        covered/total bins:                                22         22          -                      
+        missing/total bins:                                 0         22          -                      
+        % Hit:                                        100.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <car_stop,f[5]>                            30          1          -    Covered              
+            bin <car_req,f[5]>                             24          1          -    Covered              
+            bin <hall_down,f[5]>                           16          1          -    Covered              
+            bin <car_stop,f[4]>                            35          1          -    Covered              
+            bin <hall_down,f[4]>                           17          1          -    Covered              
+            bin <car_req,f[4]>                             19          1          -    Covered              
+            bin <hall_up,f[4]>                              9          1          -    Covered              
+            bin <car_stop,f[3]>                            34          1          -    Covered              
+            bin <car_stop,f[2]>                            35          1          -    Covered              
+            bin <hall_down,f[3]>                           10          1          -    Covered              
+            bin <hall_down,f[2]>                           13          1          -    Covered              
+            bin <car_req,f[3]>                             17          1          -    Covered              
+            bin <car_req,f[2]>                             18          1          -    Covered              
+            bin <hall_up,f[3]>                             14          1          -    Covered              
+            bin <hall_up,f[2]>                             13          1          -    Covered              
+            bin <car_stop,f[1]>                            40          1          -    Covered              
+            bin <hall_down,f[1]>                            9          1          -    Covered              
+            bin <car_req,f[1]>                             24          1          -    Covered              
+            bin <hall_up,f[1]>                             19          1          -    Covered              
+            bin <car_stop,f[0]>                            40          1          -    Covered              
+            bin <car_req,f[0]>                             35          1          -    Covered              
+            bin <hall_up,f[0]>                             14          1          -    Covered              
+        Illegal and Ignore Bins:
+            ignore_bin no_down_bsm                          1                     -    Occurred             
+            ignore_bin no_up_top                            1                     -    Occurred             
+    Cross stop_x_car_floor                            100.00%        100          -    Covered              
+        covered/total bins:                                12         12          -                      
+        missing/total bins:                                 0         12          -                      
+        % Hit:                                        100.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <auto[1],f[5]>                             21          1          -    Covered              
+            bin <auto[0],f[5]>                              9          1          -    Covered              
+            bin <auto[1],f[4]>                             18          1          -    Covered              
+            bin <auto[0],f[4]>                             17          1          -    Covered              
+            bin <auto[1],f[3]>                             12          1          -    Covered              
+            bin <auto[0],f[3]>                             22          1          -    Covered              
+            bin <auto[1],f[2]>                             15          1          -    Covered              
+            bin <auto[0],f[2]>                             20          1          -    Covered              
+            bin <auto[1],f[1]>                             17          1          -    Covered              
+            bin <auto[0],f[1]>                             23          1          -    Covered              
+            bin <auto[1],f[0]>                             19          1          -    Covered              
+            bin <auto[0],f[0]>                             21          1          -    Covered              
+
+COVERGROUP COVERAGE:
+----------------------------------------------------------------------------------------------------------
+Covergroup                                             Metric       Goal       Bins    Status               
+                                                                                                         
+----------------------------------------------------------------------------------------------------------
+ TYPE /elv_tb_pkg/elv_coverage/elv_cg                 100.00%        100          -    Covered              
+    covered/total bins:                                    46         46          -                      
+    missing/total bins:                                     0         46          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint cp_kind                                100.00%        100          -    Covered              
+        covered/total bins:                                 4          4          -                      
+        missing/total bins:                                 0          4          -                      
+        % Hit:                                        100.00%        100          -                      
+        ignore_bin other                                  315                     -    Occurred             
+        bin hall_up                                        70          1          -    Covered              
+        bin hall_down                                      66          1          -    Covered              
+        bin car_req                                       137          1          -    Covered              
+        bin car_stop                                      214          1          -    Covered              
+    Coverpoint cp_floor                               100.00%        100          -    Covered              
+        covered/total bins:                                 6          6          -                      
+        missing/total bins:                                 0          6          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin f[0]                                          231          1          -    Covered              
+        bin f[1]                                          132          1          -    Covered              
+        bin f[2]                                          114          1          -    Covered              
+        bin f[3]                                          109          1          -    Covered              
+        bin f[4]                                          115          1          -    Covered              
+        bin f[5]                                          101          1          -    Covered              
+    Coverpoint cp_car                                 100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin auto[0]                                       491          1          -    Covered              
+        bin auto[1]                                       311          1          -    Covered              
+    Cross kind_x_floor                                100.00%        100          -    Covered              
+        covered/total bins:                                22         22          -                      
+        missing/total bins:                                 0         22          -                      
+        % Hit:                                        100.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <car_stop,f[5]>                            30          1          -    Covered              
+            bin <car_req,f[5]>                             24          1          -    Covered              
+            bin <hall_down,f[5]>                           16          1          -    Covered              
+            bin <car_stop,f[4]>                            35          1          -    Covered              
+            bin <hall_down,f[4]>                           17          1          -    Covered              
+            bin <car_req,f[4]>                             19          1          -    Covered              
+            bin <hall_up,f[4]>                              9          1          -    Covered              
+            bin <car_stop,f[3]>                            34          1          -    Covered              
+            bin <car_stop,f[2]>                            35          1          -    Covered              
+            bin <hall_down,f[3]>                           10          1          -    Covered              
+            bin <hall_down,f[2]>                           13          1          -    Covered              
+            bin <car_req,f[3]>                             17          1          -    Covered              
+            bin <car_req,f[2]>                             18          1          -    Covered              
+            bin <hall_up,f[3]>                             14          1          -    Covered              
+            bin <hall_up,f[2]>                             13          1          -    Covered              
+            bin <car_stop,f[1]>                            40          1          -    Covered              
+            bin <hall_down,f[1]>                            9          1          -    Covered              
+            bin <car_req,f[1]>                             24          1          -    Covered              
+            bin <hall_up,f[1]>                             19          1          -    Covered              
+            bin <car_stop,f[0]>                            40          1          -    Covered              
+            bin <car_req,f[0]>                             35          1          -    Covered              
+            bin <hall_up,f[0]>                             14          1          -    Covered              
+        Illegal and Ignore Bins:
+            ignore_bin no_down_bsm                          1                     -    Occurred             
+            ignore_bin no_up_top                            1                     -    Occurred             
+    Cross stop_x_car_floor                            100.00%        100          -    Covered              
+        covered/total bins:                                12         12          -                      
+        missing/total bins:                                 0         12          -                      
+        % Hit:                                        100.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <auto[1],f[5]>                             21          1          -    Covered              
+            bin <auto[0],f[5]>                              9          1          -    Covered              
+            bin <auto[1],f[4]>                             18          1          -    Covered              
+            bin <auto[0],f[4]>                             17          1          -    Covered              
+            bin <auto[1],f[3]>                             12          1          -    Covered              
+            bin <auto[0],f[3]>                             22          1          -    Covered              
+            bin <auto[1],f[2]>                             15          1          -    Covered              
+            bin <auto[0],f[2]>                             20          1          -    Covered              
+            bin <auto[1],f[1]>                             17          1          -    Covered              
+            bin <auto[0],f[1]>                             23          1          -    Covered              
+            bin <auto[1],f[0]>                             19          1          -    Covered              
+            bin <auto[0],f[0]>                             21          1          -    Covered              
+
+TOTAL COVERGROUP COVERAGE: 100.00%  COVERGROUP TYPES: 1
+
+ASSERTION RESULTS:
+--------------------------------------------------------------------
+Name                 File(Line)                   Failure      Pass 
+                                                  Count        Count
+--------------------------------------------------------------------
+/tb_top/elv_vif/a_door_0
+                     uvm_env/elv_if.sv(50)              0          8
+/tb_top/elv_vif/a_door_1
+                     uvm_env/elv_if.sv(52)              0          8
+/tb_top/elv_vif/a_dir_0
+                     uvm_env/elv_if.sv(56)              0          9
+/tb_top/elv_vif/a_dir_1
+                     uvm_env/elv_if.sv(58)              0          9
+/tb_top/elv_vif/a_stop_0
+                     uvm_env/elv_if.sv(62)              0          8
+/tb_top/elv_vif/a_stop_1
+                     uvm_env/elv_if.sv(64)              0          8
+/tb_top/elv_vif/a_loc_0
+                     uvm_env/elv_if.sv(71)              0          8
+/tb_top/elv_vif/a_loc_1
+                     uvm_env/elv_if.sv(76)              0          8
+/tb_top/elv_vif/a_hold_0
+                     uvm_env/elv_if.sv(80)              0          8
+/tb_top/elv_vif/a_hold_1
+                     uvm_env/elv_if.sv(82)              0          8
+/tb_top/elv_vif/a_reset
+                     uvm_env/elv_if.sv(86)              0          9
+
+Total Coverage By Instance (filtered view): 97.10%
+

@@ -1,0 +1,10 @@
+TEST                       SEED     UVM_ERROR  UVM_FATAL  REF_MODEL  RESULT
+elv_reset_test             seed 1   0          0          PASS       PASS
+elv_first_response_test    seed 1   0          0          PASS       PASS
+elv_on_the_way_test        seed 1   0          0          PASS       PASS
+elv_priority_test          seed 1   0          0          PASS       PASS
+elv_dispatcher_test        seed 1   0          0          PASS       PASS
+elv_request_test           seed 1   0          0          PASS       PASS
+elv_random_test            seed 1   0          0          PASS       PASS
+elv_dense_test             seed 1   0          0          PASS       PASS
+elv_corner_test            seed 1   0          0          PASS       PASS

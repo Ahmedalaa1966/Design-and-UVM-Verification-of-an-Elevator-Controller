@@ -1,0 +1,514 @@
+# End time: 13:06:24 on Dec 02,2026, Elapsed time: 0:00:37
+# Errors: 0, Warnings: 0
+# vsim -voptargs="+acc" -coverage -onfinish stop -sv_seed 1 -l logs/elv_corner_test_1.log work.tb_top "+UVM_TESTNAME=elv_corner_test" 
+# Start time: 13:06:24 on Dec 02,2026
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# Loading sv_std.std
+# Loading work.elv_if(fast)
+# Loading mtiUvm.uvm_pkg(fast)
+# Loading work.elv_tb_pkg(fast)
+# Loading mtiUvm.questa_uvm_pkg(fast)
+# Loading work.tb_top(fast)
+# Loading work.elv_if(fast__2)
+# Loading work.elevator_controller(fast)
+# Loading work.elevator_fsm(fast)
+# Loading D:/programs/questasim download/uvm-1.1d\win64\uvm_dpi.dll
+# ----------------------------------------------------------------
+# UVM-1.1d
+# (C) 2007-2013 Mentor Graphics Corporation
+# (C) 2007-2013 Cadence Design Systems, Inc.
+# (C) 2006-2013 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_MUST_HAVE_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(277) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.3
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(278) @ 0: reporter [Questa UVM]  questa_uvm::init(+struct)
+# UVM_INFO @ 0: reporter [RNTST] Running test elv_corner_test...
+# UVM_INFO uvm_env/elv_env.sv(25) @ 0: uvm_test_top.envh [elv_env] elv Environment build phase
+# UVM_INFO uvm_env/elv_scoreboard.sv(67) @ 0: uvm_test_top.envh.scbh [elv_scoreboard] elv scoreboard build phase
+# UVM_INFO @ 0: reporter [UVMTOP] UVM testbench topology:
+# ------------------------------------------------------------------
+# Name                       Type                        Size  Value
+# ------------------------------------------------------------------
+# uvm_test_top               elv_corner_test             -     @471 
+#   envh                     elv_env                     -     @478 
+#     agenth                 elv_agent                   -     @485 
+#       drvh                 elv_driver                  -     @515 
+#         rsp_port           uvm_analysis_port           -     @530 
+#         seq_item_port      uvm_seq_item_pull_port      -     @522 
+#       monh                 elv_monitor                 -     @508 
+#         mon_ap             uvm_analysis_port           -     @647 
+#       sqrh                 elv_sequencer               -     @538 
+#         rsp_export         uvm_analysis_export         -     @545 
+#         seq_item_export    uvm_seq_item_pull_imp       -     @639 
+#         arbitration_queue  array                       0     -    
+#         lock_queue         array                       0     -    
+#         num_last_reqs      integral                    32    'd1  
+#         num_last_rsps      integral                    32    'd1  
+#     covh                   elv_coverage                -     @499 
+#       analysis_export      uvm_analysis_export         -     @660 
+#       fifo                 uvm_tlm_analysis_fifo #(T)  -     @668 
+#         analysis_export    uvm_analysis_imp            -     @707 
+#         get_ap             uvm_analysis_port           -     @699 
+#         get_peek_export    uvm_get_peek_imp            -     @683 
+#         put_ap             uvm_analysis_port           -     @691 
+#         put_export         uvm_put_imp                 -     @675 
+#     scbh                   elv_scoreboard              -     @492 
+#       analysis_export      uvm_analysis_export         -     @715 
+#       fifo                 uvm_tlm_analysis_fifo #(T)  -     @723 
+#         analysis_export    uvm_analysis_imp            -     @762 
+#         get_ap             uvm_analysis_port           -     @754 
+#         get_peek_export    uvm_get_peek_imp            -     @738 
+#         put_ap             uvm_analysis_port           -     @746 
+#         put_export         uvm_put_imp                 -     @730 
+# ------------------------------------------------------------------
+# 
+# UVM_INFO uvm_env/elv_sequence.sv(84) @ 0: uvm_test_top.envh.agenth.sqrh@@seq [elv_corner_seq] ==== running coverage corner cases ====
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 45: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=1 kind=HALL_DOWN car=0 floor=1 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 65: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=3 kind=CAR_STOP  car=0 floor=1 delay=0
+# UVM_INFO uvm_env/elv_scoreboard.sv(154) @ 65: uvm_test_top.envh.scbh [elv_scoreboard] SERVED hall DOWN at floor 1 (car 0)
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 165: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=13 kind=CAR_LEAVE car=0 floor=1 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 335: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=30 kind=CAR_REQ   car=0 floor=0 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 355: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=32 kind=CAR_REQ   car=1 floor=5 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 565: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=53 kind=CAR_STOP  car=0 floor=0 delay=0
+# UVM_INFO uvm_env/elv_scoreboard.sv(154) @ 565: uvm_test_top.envh.scbh [elv_scoreboard] SERVED car request at floor 0 (car 0)
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 605: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=57 kind=HALL_UP   car=0 floor=0 delay=0
+# UVM_INFO uvm_env/elv_scoreboard.sv(154) @ 605: uvm_test_top.envh.scbh [elv_scoreboard] SERVED hall UP (car already there) at floor 0 (car -1)
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 665: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=63 kind=CAR_LEAVE car=0 floor=0 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 675: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=64 kind=CAR_STOP  car=0 floor=0 delay=0
+# UVM_INFO uvm_env/elv_scoreboard.sv(143) @ 675: uvm_test_top.envh.scbh [elv_scoreboard] car 0 stopped at floor 0 with no pending request (re-open / turn-around)
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 775: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=74 kind=CAR_LEAVE car=0 floor=0 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 1185: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=115 kind=CAR_STOP  car=1 floor=5 delay=0
+# UVM_INFO uvm_env/elv_scoreboard.sv(154) @ 1185: uvm_test_top.envh.scbh [elv_scoreboard] SERVED car request at floor 5 (car 1)
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 1285: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=125 kind=CAR_LEAVE car=1 floor=5 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 2035: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=200 kind=CAR_REQ   car=0 floor=3 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 2665: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=263 kind=CAR_STOP  car=0 floor=3 delay=0
+# UVM_INFO uvm_env/elv_scoreboard.sv(154) @ 2665: uvm_test_top.envh.scbh [elv_scoreboard] SERVED car request at floor 3 (car 0)
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 2755: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=272 kind=HALL_UP   car=0 floor=3 delay=0
+# UVM_INFO uvm_env/elv_scoreboard.sv(154) @ 2755: uvm_test_top.envh.scbh [elv_scoreboard] SERVED hall UP (car already there) at floor 3 (car -1)
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 2765: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=273 kind=CAR_LEAVE car=0 floor=3 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 2775: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=274 kind=CAR_STOP  car=0 floor=3 delay=0
+# UVM_INFO uvm_env/elv_scoreboard.sv(143) @ 2775: uvm_test_top.envh.scbh [elv_scoreboard] car 0 stopped at floor 3 with no pending request (re-open / turn-around)
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 2875: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=284 kind=CAR_LEAVE car=0 floor=3 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 3535: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=350 kind=CAR_REQ   car=0 floor=1 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 3965: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=393 kind=CAR_STOP  car=0 floor=1 delay=0
+# UVM_INFO uvm_env/elv_scoreboard.sv(154) @ 3965: uvm_test_top.envh.scbh [elv_scoreboard] SERVED car request at floor 1 (car 0)
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 4055: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=402 kind=HALL_DOWN car=0 floor=1 delay=0
+# UVM_INFO uvm_env/elv_scoreboard.sv(154) @ 4055: uvm_test_top.envh.scbh [elv_scoreboard] SERVED hall DOWN (car already there) at floor 1 (car -1)
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 4065: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=403 kind=CAR_LEAVE car=0 floor=1 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 4075: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=404 kind=CAR_STOP  car=0 floor=1 delay=0
+# UVM_INFO uvm_env/elv_scoreboard.sv(143) @ 4075: uvm_test_top.envh.scbh [elv_scoreboard] car 0 stopped at floor 1 with no pending request (re-open / turn-around)
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 4175: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=414 kind=CAR_LEAVE car=0 floor=1 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 4535: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=450 kind=HALL_DOWN car=0 floor=5 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 4555: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=452 kind=CAR_STOP  car=1 floor=5 delay=0
+# UVM_INFO uvm_env/elv_scoreboard.sv(154) @ 4555: uvm_test_top.envh.scbh [elv_scoreboard] SERVED hall DOWN at floor 5 (car 1)
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 4655: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=462 kind=CAR_LEAVE car=1 floor=5 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 5035: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=500 kind=CAR_REQ   car=1 floor=2 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 5585: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=555 kind=CAR_REQ   car=0 floor=0 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 5665: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=563 kind=CAR_STOP  car=1 floor=2 delay=0
+# UVM_INFO uvm_env/elv_scoreboard.sv(154) @ 5665: uvm_test_top.envh.scbh [elv_scoreboard] SERVED car request at floor 2 (car 1)
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 5695: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=566 kind=HALL_UP   car=0 floor=2 delay=0
+# UVM_INFO uvm_env/elv_scoreboard.sv(154) @ 5695: uvm_test_top.envh.scbh [elv_scoreboard] SERVED hall UP (car already there) at floor 2 (car -1)
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 5765: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=573 kind=CAR_LEAVE car=1 floor=2 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 5775: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=574 kind=CAR_STOP  car=1 floor=2 delay=0
+# UVM_INFO uvm_env/elv_scoreboard.sv(143) @ 5775: uvm_test_top.envh.scbh [elv_scoreboard] car 1 stopped at floor 2 with no pending request (re-open / turn-around)
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 5815: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=578 kind=CAR_STOP  car=0 floor=0 delay=0
+# UVM_INFO uvm_env/elv_scoreboard.sv(154) @ 5815: uvm_test_top.envh.scbh [elv_scoreboard] SERVED car request at floor 0 (car 0)
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 5875: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=584 kind=CAR_LEAVE car=1 floor=2 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 5915: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=588 kind=CAR_LEAVE car=0 floor=0 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 6535: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=650 kind=CAR_REQ   car=1 floor=4 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 6965: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=693 kind=CAR_STOP  car=1 floor=4 delay=0
+# UVM_INFO uvm_env/elv_scoreboard.sv(154) @ 6965: uvm_test_top.envh.scbh [elv_scoreboard] SERVED car request at floor 4 (car 1)
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 7055: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=702 kind=HALL_UP   car=0 floor=4 delay=0
+# UVM_INFO uvm_env/elv_scoreboard.sv(154) @ 7055: uvm_test_top.envh.scbh [elv_scoreboard] SERVED hall UP (car already there) at floor 4 (car -1)
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 7065: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=703 kind=CAR_LEAVE car=1 floor=4 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 7075: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=704 kind=CAR_STOP  car=1 floor=4 delay=0
+# UVM_INFO uvm_env/elv_scoreboard.sv(143) @ 7075: uvm_test_top.envh.scbh [elv_scoreboard] car 1 stopped at floor 4 with no pending request (re-open / turn-around)
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 7175: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=714 kind=CAR_LEAVE car=1 floor=4 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 7535: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=750 kind=CAR_REQ   car=1 floor=3 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 7765: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=773 kind=CAR_STOP  car=1 floor=3 delay=0
+# UVM_INFO uvm_env/elv_scoreboard.sv(154) @ 7765: uvm_test_top.envh.scbh [elv_scoreboard] SERVED car request at floor 3 (car 1)
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 7855: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=782 kind=HALL_DOWN car=0 floor=3 delay=0
+# UVM_INFO uvm_env/elv_scoreboard.sv(154) @ 7855: uvm_test_top.envh.scbh [elv_scoreboard] SERVED hall DOWN (car already there) at floor 3 (car -1)
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 7865: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=783 kind=CAR_LEAVE car=1 floor=3 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 7875: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=784 kind=CAR_STOP  car=1 floor=3 delay=0
+# UVM_INFO uvm_env/elv_scoreboard.sv(143) @ 7875: uvm_test_top.envh.scbh [elv_scoreboard] car 1 stopped at floor 3 with no pending request (re-open / turn-around)
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 7975: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=794 kind=CAR_LEAVE car=1 floor=3 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 8485: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=845 kind=CAR_REQ   car=0 floor=4 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 8505: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=847 kind=CAR_REQ   car=1 floor=0 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 8625: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=859 kind=RESET     car=0 floor=0 delay=0
+# UVM_INFO uvm_env/elv_scoreboard.sv(109) @ 8625: uvm_test_top.envh.scbh [elv_scoreboard] reset in the middle of the test : all pending requests cleared
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 8635: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=860 kind=RESET     car=0 floor=0 delay=0
+# UVM_INFO uvm_env/elv_scoreboard.sv(109) @ 8635: uvm_test_top.envh.scbh [elv_scoreboard] reset in the middle of the test : all pending requests cleared
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 8645: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=861 kind=RESET     car=0 floor=0 delay=0
+# UVM_INFO uvm_env/elv_scoreboard.sv(109) @ 8645: uvm_test_top.envh.scbh [elv_scoreboard] reset in the middle of the test : all pending requests cleared
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 8875: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=884 kind=CAR_REQ   car=0 floor=1 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 8895: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=886 kind=CAR_REQ   car=1 floor=2 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 9105: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=907 kind=CAR_STOP  car=0 floor=1 delay=0
+# UVM_INFO uvm_env/elv_scoreboard.sv(154) @ 9105: uvm_test_top.envh.scbh [elv_scoreboard] SERVED car request at floor 1 (car 0)
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 9125: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=909 kind=CAR_STOP  car=1 floor=2 delay=0
+# UVM_INFO uvm_env/elv_scoreboard.sv(154) @ 9125: uvm_test_top.envh.scbh [elv_scoreboard] SERVED car request at floor 2 (car 1)
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 9175: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=914 kind=RESET     car=0 floor=0 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 9175: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=914 kind=CAR_LEAVE car=0 floor=1 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 9175: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=914 kind=CAR_LEAVE car=1 floor=2 delay=0
+# UVM_INFO uvm_env/elv_scoreboard.sv(109) @ 9175: uvm_test_top.envh.scbh [elv_scoreboard] reset in the middle of the test : all pending requests cleared
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 9185: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=915 kind=RESET     car=0 floor=0 delay=0
+# UVM_INFO uvm_env/elv_scoreboard.sv(109) @ 9185: uvm_test_top.envh.scbh [elv_scoreboard] reset in the middle of the test : all pending requests cleared
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 9195: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=916 kind=RESET     car=0 floor=0 delay=0
+# UVM_INFO uvm_env/elv_scoreboard.sv(109) @ 9195: uvm_test_top.envh.scbh [elv_scoreboard] reset in the middle of the test : all pending requests cleared
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 9675: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=964 kind=CAR_REQ   car=0 floor=2 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 9695: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=966 kind=HALL_DOWN car=0 floor=4 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 9905: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=987 kind=CAR_STOP  car=0 floor=2 delay=0
+# UVM_INFO uvm_env/elv_scoreboard.sv(154) @ 9905: uvm_test_top.envh.scbh [elv_scoreboard] SERVED car request at floor 2 (car 0)
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 10005: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=997 kind=CAR_LEAVE car=0 floor=2 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 10125: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=1009 kind=CAR_STOP  car=1 floor=4 delay=0
+# UVM_INFO uvm_env/elv_scoreboard.sv(154) @ 10125: uvm_test_top.envh.scbh [elv_scoreboard] SERVED hall DOWN at floor 4 (car 1)
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 10225: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=1019 kind=CAR_LEAVE car=1 floor=4 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 10325: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=1029 kind=CAR_REQ   car=1 floor=5 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 10345: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=1031 kind=CAR_REQ   car=0 floor=0 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 10445: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=1041 kind=RESET     car=0 floor=0 delay=0
+# UVM_INFO uvm_env/elv_scoreboard.sv(109) @ 10445: uvm_test_top.envh.scbh [elv_scoreboard] reset in the middle of the test : all pending requests cleared
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 10455: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=1042 kind=RESET     car=0 floor=0 delay=0
+# UVM_INFO uvm_env/elv_scoreboard.sv(109) @ 10455: uvm_test_top.envh.scbh [elv_scoreboard] reset in the middle of the test : all pending requests cleared
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 10465: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=1043 kind=RESET     car=0 floor=0 delay=0
+# UVM_INFO uvm_env/elv_scoreboard.sv(109) @ 10465: uvm_test_top.envh.scbh [elv_scoreboard] reset in the middle of the test : all pending requests cleared
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 10775: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=1074 kind=CAR_REQ   car=0 floor=1 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 11005: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=1097 kind=CAR_STOP  car=0 floor=1 delay=0
+# UVM_INFO uvm_env/elv_scoreboard.sv(154) @ 11005: uvm_test_top.envh.scbh [elv_scoreboard] SERVED car request at floor 1 (car 0)
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 11105: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=1107 kind=CAR_LEAVE car=0 floor=1 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 11405: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=1137 kind=CAR_REQ   car=0 floor=3 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 11425: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=1139 kind=CAR_REQ   car=0 floor=4 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 11445: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=1141 kind=CAR_REQ   car=1 floor=2 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 11465: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=1143 kind=CAR_REQ   car=1 floor=0 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 11835: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=1180 kind=CAR_STOP  car=0 floor=3 delay=0
+# UVM_INFO uvm_env/elv_scoreboard.sv(154) @ 11835: uvm_test_top.envh.scbh [elv_scoreboard] SERVED car request at floor 3 (car 0)
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 11875: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=1184 kind=CAR_STOP  car=1 floor=2 delay=0
+# UVM_INFO uvm_env/elv_scoreboard.sv(154) @ 11875: uvm_test_top.envh.scbh [elv_scoreboard] SERVED car request at floor 2 (car 1)
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 11935: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=1190 kind=CAR_LEAVE car=0 floor=3 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 11975: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=1194 kind=CAR_LEAVE car=1 floor=2 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 12145: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=1211 kind=CAR_STOP  car=0 floor=4 delay=0
+# UVM_INFO uvm_env/elv_scoreboard.sv(154) @ 12145: uvm_test_top.envh.scbh [elv_scoreboard] SERVED car request at floor 4 (car 0)
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 12165: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=1213 kind=CAR_REQ   car=0 floor=0 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 12245: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=1221 kind=CAR_LEAVE car=0 floor=4 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 12385: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=1235 kind=CAR_STOP  car=1 floor=0 delay=0
+# UVM_INFO uvm_env/elv_scoreboard.sv(154) @ 12385: uvm_test_top.envh.scbh [elv_scoreboard] SERVED car request at floor 0 (car 1)
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 12405: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=1237 kind=CAR_REQ   car=1 floor=3 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 12485: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=1245 kind=CAR_LEAVE car=1 floor=0 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 13075: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=1304 kind=CAR_STOP  car=0 floor=0 delay=0
+# UVM_INFO uvm_env/elv_scoreboard.sv(154) @ 13075: uvm_test_top.envh.scbh [elv_scoreboard] SERVED car request at floor 0 (car 0)
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 13115: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=1308 kind=CAR_STOP  car=1 floor=3 delay=0
+# UVM_INFO uvm_env/elv_scoreboard.sv(154) @ 13115: uvm_test_top.envh.scbh [elv_scoreboard] SERVED car request at floor 3 (car 1)
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 13175: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=1314 kind=CAR_LEAVE car=0 floor=0 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 13215: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=1318 kind=CAR_LEAVE car=1 floor=3 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 13435: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=1340 kind=CAR_REQ   car=0 floor=0 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 13455: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=1342 kind=CAR_STOP  car=0 floor=0 delay=0
+# UVM_INFO uvm_env/elv_scoreboard.sv(154) @ 13455: uvm_test_top.envh.scbh [elv_scoreboard] SERVED car request at floor 0 (car 0)
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 13555: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=1352 kind=CAR_LEAVE car=0 floor=0 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 14945: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=1491 kind=CAR_REQ   car=0 floor=2 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 14965: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=1493 kind=CAR_REQ   car=0 floor=4 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 15375: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=1534 kind=CAR_STOP  car=0 floor=2 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 15375: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=1534 kind=CAR_REQ   car=0 floor=1 delay=0
+# UVM_INFO uvm_env/elv_scoreboard.sv(154) @ 15375: uvm_test_top.envh.scbh [elv_scoreboard] SERVED car request at floor 2 (car 0)
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 15475: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=1544 kind=CAR_LEAVE car=0 floor=2 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 15885: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=1585 kind=CAR_STOP  car=0 floor=4 delay=0
+# UVM_INFO uvm_env/elv_scoreboard.sv(154) @ 15885: uvm_test_top.envh.scbh [elv_scoreboard] SERVED car request at floor 4 (car 0)
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 15985: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=1595 kind=CAR_LEAVE car=0 floor=4 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 16405: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=1637 kind=CAR_REQ   car=0 floor=1 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 16615: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=1658 kind=CAR_STOP  car=0 floor=1 delay=0
+# UVM_INFO uvm_env/elv_scoreboard.sv(154) @ 16615: uvm_test_top.envh.scbh [elv_scoreboard] SERVED car request at floor 1 (car 0)
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 16715: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=1668 kind=CAR_LEAVE car=0 floor=1 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 17915: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=1788 kind=CAR_REQ   car=0 floor=1 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 17935: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=1790 kind=CAR_STOP  car=0 floor=1 delay=0
+# UVM_INFO uvm_env/elv_scoreboard.sv(154) @ 17935: uvm_test_top.envh.scbh [elv_scoreboard] SERVED car request at floor 1 (car 0)
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 17955: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=1792 kind=DOOR_ON   car=0 floor=0 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 18355: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=1832 kind=DOOR_OFF  car=0 floor=0 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 18365: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=1833 kind=CAR_LEAVE car=0 floor=1 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 18555: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=1852 kind=CAR_REQ   car=0 floor=1 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 18575: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=1854 kind=CAR_STOP  car=0 floor=1 delay=0
+# UVM_INFO uvm_env/elv_scoreboard.sv(154) @ 18575: uvm_test_top.envh.scbh [elv_scoreboard] SERVED car request at floor 1 (car 0)
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 18595: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=1856 kind=DOOR_ON   car=0 floor=0 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 18605: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=1857 kind=DOOR_OFF  car=0 floor=0 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 18615: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=1858 kind=DOOR_ON   car=0 floor=0 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 18625: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=1859 kind=DOOR_OFF  car=0 floor=0 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 18635: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=1860 kind=DOOR_ON   car=0 floor=0 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 18645: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=1861 kind=DOOR_OFF  car=0 floor=0 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 18655: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=1862 kind=DOOR_ON   car=0 floor=0 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 18665: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=1863 kind=DOOR_OFF  car=0 floor=0 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 18675: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=1864 kind=CAR_LEAVE car=0 floor=1 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 18675: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=1864 kind=DOOR_ON   car=0 floor=0 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 18685: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=1865 kind=DOOR_OFF  car=0 floor=0 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 18695: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=1866 kind=DOOR_ON   car=0 floor=0 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 18705: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=1867 kind=DOOR_OFF  car=0 floor=0 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 18715: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=1868 kind=DOOR_ON   car=0 floor=0 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 18725: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=1869 kind=DOOR_OFF  car=0 floor=0 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 18735: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=1870 kind=DOOR_ON   car=0 floor=0 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 18745: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=1871 kind=DOOR_OFF  car=0 floor=0 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 18755: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=1872 kind=DOOR_ON   car=0 floor=0 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 18765: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=1873 kind=DOOR_OFF  car=0 floor=0 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 18775: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=1874 kind=DOOR_ON   car=0 floor=0 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 18785: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=1875 kind=DOOR_OFF  car=0 floor=0 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 18795: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=1876 kind=DOOR_ON   car=0 floor=0 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 18805: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=1877 kind=DOOR_OFF  car=0 floor=0 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 18815: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=1878 kind=DOOR_ON   car=0 floor=0 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 18825: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=1879 kind=DOOR_OFF  car=0 floor=0 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 18835: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=1880 kind=DOOR_ON   car=0 floor=0 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 18845: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=1881 kind=DOOR_OFF  car=0 floor=0 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 18855: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=1882 kind=DOOR_ON   car=0 floor=0 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 18865: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=1883 kind=DOOR_OFF  car=0 floor=0 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 18875: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=1884 kind=DOOR_ON   car=0 floor=0 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 18885: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=1885 kind=DOOR_OFF  car=0 floor=0 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 18895: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=1886 kind=DOOR_ON   car=0 floor=0 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 18905: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=1887 kind=DOOR_OFF  car=0 floor=0 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 18915: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=1888 kind=DOOR_ON   car=0 floor=0 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 18925: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=1889 kind=DOOR_OFF  car=0 floor=0 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 18935: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=1890 kind=DOOR_ON   car=0 floor=0 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 18945: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=1891 kind=DOOR_OFF  car=0 floor=0 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 18955: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=1892 kind=DOOR_ON   car=0 floor=0 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 18965: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=1893 kind=DOOR_OFF  car=0 floor=0 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 18975: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=1894 kind=DOOR_ON   car=0 floor=0 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 18985: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=1895 kind=DOOR_OFF  car=0 floor=0 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 19195: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=1916 kind=CAR_REQ   car=1 floor=1 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 19625: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=1959 kind=CAR_STOP  car=1 floor=1 delay=0
+# UVM_INFO uvm_env/elv_scoreboard.sv(154) @ 19625: uvm_test_top.envh.scbh [elv_scoreboard] SERVED car request at floor 1 (car 1)
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 19725: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=1969 kind=CAR_LEAVE car=1 floor=1 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 20705: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=2067 kind=CAR_REQ   car=1 floor=1 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 20725: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=2069 kind=CAR_STOP  car=1 floor=1 delay=0
+# UVM_INFO uvm_env/elv_scoreboard.sv(154) @ 20725: uvm_test_top.envh.scbh [elv_scoreboard] SERVED car request at floor 1 (car 1)
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 20745: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=2071 kind=DOOR_ON   car=1 floor=0 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 21145: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=2111 kind=DOOR_OFF  car=1 floor=0 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 21155: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=2112 kind=CAR_LEAVE car=1 floor=1 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 21345: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=2131 kind=CAR_REQ   car=1 floor=1 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 21365: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=2133 kind=CAR_STOP  car=1 floor=1 delay=0
+# UVM_INFO uvm_env/elv_scoreboard.sv(154) @ 21365: uvm_test_top.envh.scbh [elv_scoreboard] SERVED car request at floor 1 (car 1)
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 21385: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=2135 kind=DOOR_ON   car=1 floor=0 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 21395: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=2136 kind=DOOR_OFF  car=1 floor=0 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 21405: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=2137 kind=DOOR_ON   car=1 floor=0 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 21415: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=2138 kind=DOOR_OFF  car=1 floor=0 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 21425: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=2139 kind=DOOR_ON   car=1 floor=0 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 21435: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=2140 kind=DOOR_OFF  car=1 floor=0 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 21445: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=2141 kind=DOOR_ON   car=1 floor=0 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 21455: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=2142 kind=DOOR_OFF  car=1 floor=0 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 21465: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=2143 kind=CAR_LEAVE car=1 floor=1 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 21465: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=2143 kind=DOOR_ON   car=1 floor=0 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 21475: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=2144 kind=DOOR_OFF  car=1 floor=0 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 21485: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=2145 kind=DOOR_ON   car=1 floor=0 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 21495: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=2146 kind=DOOR_OFF  car=1 floor=0 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 21505: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=2147 kind=DOOR_ON   car=1 floor=0 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 21515: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=2148 kind=DOOR_OFF  car=1 floor=0 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 21525: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=2149 kind=DOOR_ON   car=1 floor=0 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 21535: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=2150 kind=DOOR_OFF  car=1 floor=0 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 21545: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=2151 kind=DOOR_ON   car=1 floor=0 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 21555: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=2152 kind=DOOR_OFF  car=1 floor=0 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 21565: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=2153 kind=DOOR_ON   car=1 floor=0 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 21575: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=2154 kind=DOOR_OFF  car=1 floor=0 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 21585: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=2155 kind=DOOR_ON   car=1 floor=0 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 21595: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=2156 kind=DOOR_OFF  car=1 floor=0 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 21605: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=2157 kind=DOOR_ON   car=1 floor=0 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 21615: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=2158 kind=DOOR_OFF  car=1 floor=0 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 21625: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=2159 kind=DOOR_ON   car=1 floor=0 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 21635: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=2160 kind=DOOR_OFF  car=1 floor=0 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 21645: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=2161 kind=DOOR_ON   car=1 floor=0 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 21655: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=2162 kind=DOOR_OFF  car=1 floor=0 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 21665: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=2163 kind=DOOR_ON   car=1 floor=0 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 21675: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=2164 kind=DOOR_OFF  car=1 floor=0 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 21685: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=2165 kind=DOOR_ON   car=1 floor=0 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 21695: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=2166 kind=DOOR_OFF  car=1 floor=0 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 21705: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=2167 kind=DOOR_ON   car=1 floor=0 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 21715: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=2168 kind=DOOR_OFF  car=1 floor=0 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 21725: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=2169 kind=DOOR_ON   car=1 floor=0 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 21735: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=2170 kind=DOOR_OFF  car=1 floor=0 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 21745: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=2171 kind=DOOR_ON   car=1 floor=0 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 21755: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=2172 kind=DOOR_OFF  car=1 floor=0 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 21765: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=2173 kind=DOOR_ON   car=1 floor=0 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 21775: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=2174 kind=DOOR_OFF  car=1 floor=0 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 21985: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=2195 kind=CAR_REQ   car=0 floor=5 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 22005: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=2197 kind=CAR_REQ   car=1 floor=1 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 22025: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=2199 kind=CAR_STOP  car=1 floor=1 delay=0
+# UVM_INFO uvm_env/elv_scoreboard.sv(154) @ 22025: uvm_test_top.envh.scbh [elv_scoreboard] SERVED car request at floor 1 (car 1)
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 22125: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=2209 kind=CAR_LEAVE car=1 floor=1 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 22815: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=2278 kind=CAR_STOP  car=0 floor=5 delay=0
+# UVM_INFO uvm_env/elv_scoreboard.sv(154) @ 22815: uvm_test_top.envh.scbh [elv_scoreboard] SERVED car request at floor 5 (car 0)
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 22915: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=2288 kind=CAR_LEAVE car=0 floor=5 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 23515: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=2348 kind=DOOR_ON   car=0 floor=0 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 23535: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=2350 kind=CAR_REQ   car=1 floor=0 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 23555: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=2352 kind=DOOR_ON   car=1 floor=0 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 23575: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=2354 kind=HALL_UP   car=0 floor=0 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 23595: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=2356 kind=HALL_UP   car=0 floor=1 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 23615: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=2358 kind=HALL_UP   car=0 floor=2 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 23635: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=2360 kind=HALL_UP   car=0 floor=3 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 23655: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=2362 kind=HALL_UP   car=0 floor=4 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 23675: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=2364 kind=HALL_DOWN car=0 floor=1 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 23695: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=2366 kind=HALL_DOWN car=0 floor=2 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 23715: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=2368 kind=HALL_DOWN car=0 floor=3 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 23735: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=2370 kind=HALL_DOWN car=0 floor=4 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 23945: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=2391 kind=DOOR_OFF  car=0 floor=0 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 23965: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=2393 kind=DOOR_OFF  car=1 floor=0 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 24165: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=2413 kind=CAR_STOP  car=0 floor=4 delay=0
+# UVM_INFO uvm_env/elv_scoreboard.sv(154) @ 24165: uvm_test_top.envh.scbh [elv_scoreboard] SERVED hall UP at floor 4 (car 0)
+# UVM_INFO uvm_env/elv_scoreboard.sv(154) @ 24165: uvm_test_top.envh.scbh [elv_scoreboard] SERVED hall DOWN at floor 4 (car 0)
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 24175: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=2414 kind=CAR_STOP  car=1 floor=0 delay=0
+# UVM_INFO uvm_env/elv_scoreboard.sv(154) @ 24175: uvm_test_top.envh.scbh [elv_scoreboard] SERVED car request at floor 0 (car 1)
+# UVM_INFO uvm_env/elv_scoreboard.sv(154) @ 24175: uvm_test_top.envh.scbh [elv_scoreboard] SERVED hall UP at floor 0 (car 1)
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 24265: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=2423 kind=CAR_LEAVE car=0 floor=4 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 24275: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=2424 kind=CAR_LEAVE car=1 floor=0 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 24475: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=2444 kind=CAR_STOP  car=0 floor=3 delay=0
+# UVM_INFO uvm_env/elv_scoreboard.sv(154) @ 24475: uvm_test_top.envh.scbh [elv_scoreboard] SERVED hall UP at floor 3 (car 0)
+# UVM_INFO uvm_env/elv_scoreboard.sv(154) @ 24475: uvm_test_top.envh.scbh [elv_scoreboard] SERVED hall DOWN at floor 3 (car 0)
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 24505: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=2447 kind=CAR_STOP  car=1 floor=1 delay=0
+# UVM_INFO uvm_env/elv_scoreboard.sv(154) @ 24505: uvm_test_top.envh.scbh [elv_scoreboard] SERVED hall UP at floor 1 (car 1)
+# UVM_INFO uvm_env/elv_scoreboard.sv(154) @ 24505: uvm_test_top.envh.scbh [elv_scoreboard] SERVED hall DOWN at floor 1 (car 1)
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 24575: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=2454 kind=CAR_LEAVE car=0 floor=3 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 24605: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=2457 kind=CAR_LEAVE car=1 floor=1 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 24785: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=2475 kind=CAR_STOP  car=0 floor=2 delay=0
+# UVM_INFO uvm_env/elv_scoreboard.sv(154) @ 24785: uvm_test_top.envh.scbh [elv_scoreboard] SERVED hall UP at floor 2 (car 0)
+# UVM_INFO uvm_env/elv_scoreboard.sv(154) @ 24785: uvm_test_top.envh.scbh [elv_scoreboard] SERVED hall DOWN at floor 2 (car 0)
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 24885: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=2485 kind=CAR_LEAVE car=0 floor=2 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 25295: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=2526 kind=CAR_STOP  car=0 floor=0 delay=0
+# UVM_INFO uvm_env/elv_scoreboard.sv(143) @ 25295: uvm_test_top.envh.scbh [elv_scoreboard] car 0 stopped at floor 0 with no pending request (re-open / turn-around)
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 25395: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=2536 kind=CAR_LEAVE car=0 floor=0 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 25605: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=2557 kind=CAR_STOP  car=0 floor=1 delay=0
+# UVM_INFO uvm_env/elv_scoreboard.sv(143) @ 25605: uvm_test_top.envh.scbh [elv_scoreboard] car 0 stopped at floor 1 with no pending request (re-open / turn-around)
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 25705: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=2567 kind=CAR_LEAVE car=0 floor=1 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 25915: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=2588 kind=CAR_STOP  car=0 floor=2 delay=0
+# UVM_INFO uvm_env/elv_scoreboard.sv(143) @ 25915: uvm_test_top.envh.scbh [elv_scoreboard] car 0 stopped at floor 2 with no pending request (re-open / turn-around)
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 26015: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=2598 kind=CAR_LEAVE car=0 floor=2 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 26225: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=2619 kind=CAR_STOP  car=0 floor=3 delay=0
+# UVM_INFO uvm_env/elv_scoreboard.sv(143) @ 26225: uvm_test_top.envh.scbh [elv_scoreboard] car 0 stopped at floor 3 with no pending request (re-open / turn-around)
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 26325: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=2629 kind=CAR_LEAVE car=0 floor=3 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 26535: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=2650 kind=CAR_STOP  car=0 floor=4 delay=0
+# UVM_INFO uvm_env/elv_scoreboard.sv(143) @ 26535: uvm_test_top.envh.scbh [elv_scoreboard] car 0 stopped at floor 4 with no pending request (re-open / turn-around)
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 26635: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=2660 kind=CAR_LEAVE car=0 floor=4 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 27975: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=2794 kind=CAR_REQ   car=1 floor=5 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 27995: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=2796 kind=CAR_REQ   car=0 floor=1 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 28625: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=2859 kind=CAR_STOP  car=0 floor=1 delay=0
+# UVM_INFO uvm_env/elv_scoreboard.sv(154) @ 28625: uvm_test_top.envh.scbh [elv_scoreboard] SERVED car request at floor 1 (car 0)
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 28725: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=2869 kind=CAR_LEAVE car=0 floor=1 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 28805: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=2877 kind=CAR_STOP  car=1 floor=5 delay=0
+# UVM_INFO uvm_env/elv_scoreboard.sv(154) @ 28805: uvm_test_top.envh.scbh [elv_scoreboard] SERVED car request at floor 5 (car 1)
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 28905: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=2887 kind=CAR_LEAVE car=1 floor=5 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 29505: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=2947 kind=DOOR_ON   car=1 floor=0 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 29525: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=2949 kind=CAR_REQ   car=0 floor=0 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 29545: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=2951 kind=DOOR_ON   car=0 floor=0 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 29565: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=2953 kind=HALL_UP   car=0 floor=0 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 29585: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=2955 kind=HALL_UP   car=0 floor=1 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 29605: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=2957 kind=HALL_UP   car=0 floor=2 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 29625: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=2959 kind=HALL_UP   car=0 floor=3 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 29645: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=2961 kind=HALL_UP   car=0 floor=4 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 29665: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=2963 kind=HALL_DOWN car=0 floor=1 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 29685: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=2965 kind=HALL_DOWN car=0 floor=2 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 29705: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=2967 kind=HALL_DOWN car=0 floor=3 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 29725: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=2969 kind=HALL_DOWN car=0 floor=4 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 29935: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=2990 kind=DOOR_OFF  car=1 floor=0 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 29955: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=2992 kind=DOOR_OFF  car=0 floor=0 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 30155: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=3012 kind=CAR_STOP  car=1 floor=4 delay=0
+# UVM_INFO uvm_env/elv_scoreboard.sv(154) @ 30155: uvm_test_top.envh.scbh [elv_scoreboard] SERVED hall UP at floor 4 (car 1)
+# UVM_INFO uvm_env/elv_scoreboard.sv(154) @ 30155: uvm_test_top.envh.scbh [elv_scoreboard] SERVED hall DOWN at floor 4 (car 1)
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 30165: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=3013 kind=CAR_STOP  car=0 floor=0 delay=0
+# UVM_INFO uvm_env/elv_scoreboard.sv(154) @ 30165: uvm_test_top.envh.scbh [elv_scoreboard] SERVED car request at floor 0 (car 0)
+# UVM_INFO uvm_env/elv_scoreboard.sv(154) @ 30165: uvm_test_top.envh.scbh [elv_scoreboard] SERVED hall UP at floor 0 (car 0)
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 30255: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=3022 kind=CAR_LEAVE car=1 floor=4 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 30265: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=3023 kind=CAR_LEAVE car=0 floor=0 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 30465: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=3043 kind=CAR_STOP  car=1 floor=3 delay=0
+# UVM_INFO uvm_env/elv_scoreboard.sv(154) @ 30465: uvm_test_top.envh.scbh [elv_scoreboard] SERVED hall UP at floor 3 (car 1)
+# UVM_INFO uvm_env/elv_scoreboard.sv(154) @ 30465: uvm_test_top.envh.scbh [elv_scoreboard] SERVED hall DOWN at floor 3 (car 1)
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 30495: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=3046 kind=CAR_STOP  car=0 floor=1 delay=0
+# UVM_INFO uvm_env/elv_scoreboard.sv(154) @ 30495: uvm_test_top.envh.scbh [elv_scoreboard] SERVED hall UP at floor 1 (car 0)
+# UVM_INFO uvm_env/elv_scoreboard.sv(154) @ 30495: uvm_test_top.envh.scbh [elv_scoreboard] SERVED hall DOWN at floor 1 (car 0)
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 30565: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=3053 kind=CAR_LEAVE car=1 floor=3 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 30595: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=3056 kind=CAR_LEAVE car=0 floor=1 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 30775: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=3074 kind=CAR_STOP  car=1 floor=2 delay=0
+# UVM_INFO uvm_env/elv_scoreboard.sv(154) @ 30775: uvm_test_top.envh.scbh [elv_scoreboard] SERVED hall UP at floor 2 (car 1)
+# UVM_INFO uvm_env/elv_scoreboard.sv(154) @ 30775: uvm_test_top.envh.scbh [elv_scoreboard] SERVED hall DOWN at floor 2 (car 1)
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 30875: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=3084 kind=CAR_LEAVE car=1 floor=2 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 31285: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=3125 kind=CAR_STOP  car=1 floor=0 delay=0
+# UVM_INFO uvm_env/elv_scoreboard.sv(143) @ 31285: uvm_test_top.envh.scbh [elv_scoreboard] car 1 stopped at floor 0 with no pending request (re-open / turn-around)
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 31385: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=3135 kind=CAR_LEAVE car=1 floor=0 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 31595: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=3156 kind=CAR_STOP  car=1 floor=1 delay=0
+# UVM_INFO uvm_env/elv_scoreboard.sv(143) @ 31595: uvm_test_top.envh.scbh [elv_scoreboard] car 1 stopped at floor 1 with no pending request (re-open / turn-around)
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 31695: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=3166 kind=CAR_LEAVE car=1 floor=1 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 31905: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=3187 kind=CAR_STOP  car=1 floor=2 delay=0
+# UVM_INFO uvm_env/elv_scoreboard.sv(143) @ 31905: uvm_test_top.envh.scbh [elv_scoreboard] car 1 stopped at floor 2 with no pending request (re-open / turn-around)
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 32005: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=3197 kind=CAR_LEAVE car=1 floor=2 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 32215: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=3218 kind=CAR_STOP  car=1 floor=3 delay=0
+# UVM_INFO uvm_env/elv_scoreboard.sv(143) @ 32215: uvm_test_top.envh.scbh [elv_scoreboard] car 1 stopped at floor 3 with no pending request (re-open / turn-around)
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 32315: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=3228 kind=CAR_LEAVE car=1 floor=3 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 32525: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=3249 kind=CAR_STOP  car=1 floor=4 delay=0
+# UVM_INFO uvm_env/elv_scoreboard.sv(143) @ 32525: uvm_test_top.envh.scbh [elv_scoreboard] car 1 stopped at floor 4 with no pending request (re-open / turn-around)
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 32625: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=3259 kind=CAR_LEAVE car=1 floor=4 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 33965: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=3393 kind=CAR_REQ   car=0 floor=3 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 34395: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=3436 kind=CAR_STOP  car=0 floor=3 delay=0
+# UVM_INFO uvm_env/elv_scoreboard.sv(154) @ 34395: uvm_test_top.envh.scbh [elv_scoreboard] SERVED car request at floor 3 (car 0)
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 34495: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=3446 kind=CAR_LEAVE car=0 floor=3 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 35475: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=3544 kind=HALL_UP   car=0 floor=3 delay=0
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 35495: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=3546 kind=CAR_STOP  car=0 floor=3 delay=0
+# UVM_INFO uvm_env/elv_scoreboard.sv(154) @ 35495: uvm_test_top.envh.scbh [elv_scoreboard] SERVED hall UP at floor 3 (car 0)
+# UVM_INFO uvm_env/elv_monitor.sv(89) @ 35595: uvm_test_top.envh.agenth.monh [elv_monitor] observed cycle=3556 kind=CAR_LEAVE car=0 floor=3 delay=0
+# UVM_INFO verilog_src/uvm-1.1d/src/base/uvm_objection.svh(1267) @ 85585: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO uvm_env/elv_coverage.sv(67) @ 85585: uvm_test_top.envh.covh [elv_coverage] functional coverage = 100.00 %
+# UVM_INFO uvm_env/elv_scoreboard.sv(179) @ 85585: uvm_test_top.envh.scbh [PASS_COUNT] pass count  = 62
+# UVM_INFO uvm_env/elv_scoreboard.sv(180) @ 85585: uvm_test_top.envh.scbh [ERROR_COUNT] error count = 0
+# UVM_INFO uvm_env/elv_scoreboard.sv(181) @ 85585: uvm_test_top.envh.scbh [elv_scoreboard] TEST PASSED
+# UVM_INFO uvm_env/elv_scoreboard.sv(132) @ 85585: uvm_test_top.envh.scbh [elv_scoreboard] reference-model logs written: stim_log.txt , rtl_stops.txt
+# 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :  392
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [ERROR_COUNT]     1
+# [PASS_COUNT]     1
+# [Questa UVM]     2
+# [RNTST]     1
+# [TEST_DONE]     1
+# [UVMTOP]     1
+# [elv_corner_seq]     1
+# [elv_coverage]     1
+# [elv_env]     1
+# [elv_monitor]   292
+# [elv_scoreboard]    90
+# ** Note: $finish    : D:/programs/questasim download/win64/../verilog_src/uvm-1.1d/src/base/uvm_root.svh(430)
+#    Time: 85585 ns  Iteration: 53  Instance: /tb_top
+# Break in Task uvm_pkg/uvm_root::run_test at D:/programs/questasim download/win64/../verilog_src/uvm-1.1d/src/base/uvm_root.svh line 430
+# Stopped at D:/programs/questasim download/win64/../verilog_src/uvm-1.1d/src/base/uvm_root.svh line 430
+# PASS car 0: [1, 0, 0, 3, 3, 1, 1, 0, 1, 2, 1, 3, 4, 0, 0, 2, 4, 1, 1, 1, 5, 4, 3, 2, 0, 1, 2, 3, 4, 1, 0, 1, 3, 3]
+# PASS car 1: [5, 5, 2, 2, 4, 4, 3, 3, 2, 4, 2, 0, 3, 1, 1, 1, 1, 0, 1, 5, 4, 3, 2, 0, 1, 2, 3, 4]
+# QuestaSim-64 vcover 2021.1 Coverage Utility 2021.01 Jan 19 2021
+# Start time: 13:06:45 on Dec 02,2026
+# vcover merge logs/merged.ucdb logs/elv_corner_test_1.ucdb logs/elv_dense_test_1.ucdb logs/elv_dispatcher_test_1.ucdb logs/elv_first_response_test_1.ucdb logs/elv_on_the_way_test_1.ucdb logs/elv_priority_test_1.ucdb logs/elv_random_test_1.ucdb logs/elv_request_test_1.ucdb logs/elv_reset_test_1.ucdb 
+# QuestaSim-64 vcover 2021.1 Coverage Utility 2021.01 Jan 19 2021
+# Merging file logs/elv_corner_test_1.ucdb
+# Merging file logs/elv_dense_test_1.ucdb
+# Merging file logs/elv_dispatcher_test_1.ucdb
+# Merging file logs/elv_first_response_test_1.ucdb
+# Merging file logs/elv_on_the_way_test_1.ucdb
+# Merging file logs/elv_priority_test_1.ucdb
+# Merging file logs/elv_random_test_1.ucdb
+# Merging file logs/elv_request_test_1.ucdb
+# Merging file logs/elv_reset_test_1.ucdb
+# Writing merged result to logs/merged.ucdb
+# 
+# End time: 13:06:45 on Dec 02,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vcover 2021.1 Coverage Utility 2021.01 Jan 19 2021
+# Start time: 13:06:45 on Dec 02,2026
+# vcover report -details -output logs/coverage_report.txt logs/merged.ucdb 
+# End time: 13:06:46 on Dec 02,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# done : see logs/summary.txt , logs/coverage_report.txt and logs/<test>_<seed>.log
+# End time: 13:06:46 on Dec 02,2026, Elapsed time: 0:00:22
+# Errors: 0, Warnings: 0
